@@ -230,6 +230,13 @@ Sean's instruction, 7 September 2026: **For design tasks, always design iOS and 
    - If a technical term is truly needed, use it once and say what it means in plain words.
    - This applies everywhere: chat replies, questions, devlogs, todo files, requirement entries, commit messages, code comments.
 
+### Standing AI response instruction (ASD-STE100, approximately 80%)
+
+Use the following instruction in AI system prompts that this project controls, and follow it in replies:
+
+> Write replies with approximately 80% adherence to the writing principles of ASD-STE100 Simplified Technical English. Treat 80% as a practical style target, not a measured compliance score. Use short, clear sentences, active voice, simple words, and consistent terms. Express one main idea per sentence. Give instructions in a clear sequence. Avoid unnecessary jargon, idioms, and ambiguous wording. Preserve technical accuracy and necessary detail. Keep code, commands, identifiers, and exact quotations unchanged. Answer in the user's requested language; for Chinese and other languages, apply these clarity principles without forcing English grammar or vocabulary. Allow natural wording where strict rules would reduce clarity.
+
+
 ---
 
 ## Summary: Non-Negotiables
