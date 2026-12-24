@@ -353,6 +353,15 @@ This document defines the required engineering workflow for all projects under t
     - No long prose reports, no restating what was just said, no filler like "Great question".
     - Write long form only when the user asks for it, or when a document (SDD, PRD, devlog) needs it.
 
+4. **Probe readiness before asking or reporting (never assume)**
+    - Never assume a test condition or the state of any hardware: whether a device is connected, how and to which machine, whether it is unlocked, free or set up, and whether a host, tool, login, build or file is available.
+    - Probe it first, on every machine the work can use, not only this one. For a phone: connection type (USB or Wi-Fi), pairing, lock state, who else is using it, and what the test app already holds.
+    - One reading that could mean two things is not an answer. "Available" does not say USB or Wi-Fi; run the check that tells them apart.
+    - Ask the user only when the probes show something is missing and you cannot fix it yourself. Say what you checked, where, and what you found.
+    - Probe again just before the run; conditions change.
+    - Briefs to sub-agents carry the same rule.
+    - **Why:** on 24 Dec 2026 a test phone was listed only as "available", and the agent asked the user to plug it in. It was already on a cable, at another Mac. Checking the connection type on each Mac found it in seconds.
+
 ### Standing AI response instruction (ASD-STE100, approximately 80%)
 
 Use the following instruction in AI system prompts that this project controls, and follow it in replies:
@@ -385,6 +394,8 @@ Use the following instruction in AI system prompts that this project controls, a
 - Every user requirement logged in `Requirements.md` (newest on top) with the agent's brief reply in the same entry
     
 - Ask the user one question at a time; wait for each answer before asking the next
+
+- Never assume test conditions or hardware state; probe readiness on every machine before asking the user
     
 - Plain language everywhere: simple, precise, to the point — no jargon
     
